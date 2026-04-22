@@ -1,0 +1,54 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    min-height: 100vh;
+}
+
+.periodic-table {
+    display: grid;
+    /* 18 colunas de 60px cada */
+    grid-template-columns: repeat(18, 60px);
+    /* 10 linhas para acomodar os lantanídeos/actinídeos embaixo */
+    grid-template-rows: repeat(10, 70px);
+    gap: 2px;
+}
+
+.element {
+    border: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3px;
+    text-align: center;
+    font-size: 8px;
+}
+
+.num { text-align: left; font-weight: normal; }
+.sym { font-size: 16px; font-weight: bold; margin: 2px 0; }
+.name { font-size: 8px; overflow: hidden; white-space: nowrap; }
+
+/* CORES DA TABELA (Baseadas na imagem enviada) */
+.nao-metal { background-color: #b1d96b; }
+.metal-alcalino { background-color: #ffb84d; }
+.metal-alcalino-terroso { background-color: #f9e45b; }
+.metal-transicao { background-color: #f3b0bc; }
+.outros-metais { background-color: #a6c4d0; }
+.semimetal { background-color: #7ac4b5; }
+.halogenio { background-color: #a4e1e3; }
+.gas-nobre { background-color: #7bb9e8; }
+.lantanideo { background-color: #b3e5ef; }
+.actinideo { background-color: #f0c3d8; }
+
+/* Adicionando um efeito de hover para ficar moderno */
+.element:hover {
+    transform: scale(1.2);
+    z-index: 100;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
