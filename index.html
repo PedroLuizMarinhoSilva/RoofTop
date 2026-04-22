@@ -1,147 +1,91 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+'<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tabela Periódica Completa</title>
-    <link rel="stylesheet" href="style.css">
+   
+    <link rel="stylesheet" href="rooftop.css"> 
+<title>Rooftop Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 </head>
 <body>
-<div class="periodic-table">
-    
-    <div class="element nao-metal" style="grid-column: 1; grid-row: 1;"><span class="num">1</span><span class="sym">H</span><span class="name">Hidrogênio</span></div>
-    <div class="element gas-nobre" style="grid-column: 18; grid-row: 1;"><span class="num">2</span><span class="sym">He</span><span class="name">Hélio</span></div>
+    <header>
+        <ul>
 
-    <div class="element metal-alcalino" style="grid-column: 1; grid-row: 2;"><span class="num">3</span><span class="sym">Li</span><span class="name">Lítio</span></div>
-    <div class="element metal-alcalino-terroso" style="grid-column: 2; grid-row: 2;"><span class="num">4</span><span class="sym">Be</span><span class="name">Berílio</span></div>
-    <div class="element semimetal" style="grid-column: 13; grid-row: 2;"><span class="num">5</span><span class="sym">B</span><span class="name">Boro</span></div>
-    <div class="element nao-metal" style="grid-column: 14; grid-row: 2;"><span class="num">6</span><span class="sym">C</span><span class="name">Carbono</span></div>
-    <div class="element nao-metal" style="grid-column: 15; grid-row: 2;"><span class="num">7</span><span class="sym">N</span><span class="name">Nitrogênio</span></div>
-    <div class="element nao-metal" style="grid-column: 16; grid-row: 2;"><span class="num">8</span><span class="sym">O</span><span class="name">Oxigênio</span></div>
-    <div class="element halogenio" style="grid-column: 17; grid-row: 2;"><span class="num">9</span><span class="sym">F</span><span class="name">Flúor</span></div>
-    <div class="element gas-nobre" style="grid-column: 18; grid-row: 2;"><span class="num">10</span><span class="sym">Ne</span><span class="name">Neônio</span></div>
+ <li>HOME</li>
+ <li>MENU</li>
+ <li>ABOUT</li>
+ <li id="logo"> <img src="img/logo.png" alt=""> </li> 
+ 
+ <li>PAGES</li>
+ <li>BLOG</li>
+ <li>GALLERY</li>
 
-    <div class="element metal-alcalino" style="grid-column: 1; grid-row: 3;"><span class="num">11</span><span class="sym">Na</span><span class="name">Sódio</span></div>
-    <div class="element metal-alcalino-terroso" style="grid-column: 2; grid-row: 3;"><span class="num">12</span><span class="sym">Mg</span><span class="name">Magnésio</span></div>
-    <div class="element outros-metais" style="grid-column: 13; grid-row: 3;"><span class="num">13</span><span class="sym">Al</span><span class="name">Alumínio</span></div>
-    <div class="element semimetal" style="grid-column: 14; grid-row: 3;"><span class="num">14</span><span class="sym">Si</span><span class="name">Silício</span></div>
-    <div class="element nao-metal" style="grid-column: 15; grid-row: 3;"><span class="num">15</span><span class="sym">P</span><span class="name">Fósforo</span></div>
-    <div class="element nao-metal" style="grid-column: 16; grid-row: 3;"><span class="num">16</span><span class="sym">S</span><span class="name">Enxofre</span></div>
-    <div class="element halogenio" style="grid-column: 17; grid-row: 3;"><span class="num">17</span><span class="sym">Cl</span><span class="name">Cloro</span></div>
-    <div class="element gas-nobre" style="grid-column: 18; grid-row: 3;"><span class="num">18</span><span class="sym">Ar</span><span class="name">Argônio</span></div>
+        </ul>
+    </header>
+    <section id="sec01"> 
+        
+    </section>
+<div class="texto">
 
-    <div class="element metal-alcalino" style="grid-column: 1; grid-row: 4;"><span class="num">19</span><span class="sym">K</span><span class="name">Potássio</span></div>
-    <div class="element metal-alcalino-terroso" style="grid-column: 2; grid-row: 4;"><span class="num">20</span><span class="sym">Ca</span><span class="name">Cálcio</span></div>
-    <div class="element metal-transicao" style="grid-column: 3; grid-row: 4;"><span class="num">21</span><span class="sym">Sc</span><span class="name">Escândio</span></div>
-    <div class="element metal-transicao" style="grid-column: 4; grid-row: 4;"><span class="num">22</span><span class="sym">Ti</span><span class="name">Titânio</span></div>
-    <div class="element metal-transicao" style="grid-column: 5; grid-row: 4;"><span class="num">23</span><span class="sym">V</span><span class="name">Vanádio</span></div>
-    <div class="element metal-transicao" style="grid-column: 6; grid-row: 4;"><span class="num">24</span><span class="sym">Cr</span><span class="name">Crômio</span></div>
-    <div class="element metal-transicao" style="grid-column: 7; grid-row: 4;"><span class="num">25</span><span class="sym">Mn</span><span class="name">Manganês</span></div>
-    <div class="element metal-transicao" style="grid-column: 8; grid-row: 4;"><span class="num">26</span><span class="sym">Fe</span><span class="name">Ferro</span></div>
-    <div class="element metal-transicao" style="grid-column: 9; grid-row: 4;"><span class="num">27</span><span class="sym">Co</span><span class="name">Cobalto</span></div>
-    <div class="element metal-transicao" style="grid-column: 10; grid-row: 4;"><span class="num">28</span><span class="sym">Ni</span><span class="name">Níquel</span></div>
-    <div class="element metal-transicao" style="grid-column: 11; grid-row: 4;"><span class="num">29</span><span class="sym">Cu</span><span class="name">Cobre</span></div>
-    <div class="element metal-transicao" style="grid-column: 12; grid-row: 4;"><span class="num">30</span><span class="sym">Zn</span><span class="name">Zinco</span></div>
-    <div class="element outros-metais" style="grid-column: 13; grid-row: 4;"><span class="num">31</span><span class="sym">Ga</span><span class="name">Gálio</span></div>
-    <div class="element semimetal" style="grid-column: 14; grid-row: 4;"><span class="num">32</span><span class="sym">Ge</span><span class="name">Germânio</span></div>
-    <div class="element semimetal" style="grid-column: 15; grid-row: 4;"><span class="num">33</span><span class="sym">As</span><span class="name">Arsênio</span></div>
-    <div class="element nao-metal" style="grid-column: 16; grid-row: 4;"><span class="num">34</span><span class="sym">Se</span><span class="name">Selênio</span></div>
-    <div class="element halogenio" style="grid-column: 17; grid-row: 4;"><span class="num">35</span><span class="sym">Br</span><span class="name">Bromo</span></div>
-    <div class="element gas-nobre" style="grid-column: 18; grid-row: 4;"><span class="num">36</span><span class="sym">Kr</span><span class="name">Criptônio</span></div>
+   DAILY FOOD <br>
+COURSES <br>
+WITH DRINKS <br>
 
-    <div class="element lantanideo" style="grid-column: 3; grid-row: 9;"><span class="num">57</span><span class="sym">La</span><span class="name">Lantânio</span></div>
-    <div class="element lantanideo" style="grid-column: 4; grid-row: 9;"><span class="num">58</span><span class="sym">Ce</span><span class="name">Cério</span></div>
-    <div class="element actinideo" style="grid-column: 3; grid-row: 10;"><span class="num">89</span><span class="sym">Ac</span><span class="name">Actínio</span></div>
-    <div class="element actinideo" style="grid-column: 4; grid-row: 10;"><span class="num">90</span><span class="sym">Th</span><span class="name">Tório</span></div>
-    <div class="element metal-alcalino" style="grid-column: 1; grid-row: 5;"><span class="num">37</span><span class="sym">Rb</span><span class="name">Rubídio</span></div>
-    <div class="element metal-alcalino-terroso" style="grid-column: 2; grid-row: 5;"><span class="num">38</span><span class="sym">Sr</span><span class="name">Estrôncio</span></div>
-    <div class="element metal-transicao" style="grid-column: 3; grid-row: 5;"><span class="num">39</span><span class="sym">Y</span><span class="name">Ítrio</span></div>
-    <div class="element metal-transicao" style="grid-column: 4; grid-row: 5;"><span class="num">40</span><span class="sym">Zr</span><span class="name">Zircônio</span></div>
-    <div class="element metal-transicao" style="grid-column: 5; grid-row: 5;"><span class="num">41</span><span class="sym">Nb</span><span class="name">Nióbio</span></div>
-    <div class="element metal-transicao" style="grid-column: 6; grid-row: 5;"><span class="num">42</span><span class="sym">Mo</span><span class="name">Molibdênio</span></div>
-    <div class="element metal-transicao" style="grid-column: 7; grid-row: 5;"><span class="num">43</span><span class="sym">Tc</span><span class="name">Tecnécio</span></div>
-    <div class="element metal-transicao" style="grid-column: 8; grid-row: 5;"><span class="num">44</span><span class="sym">Ru</span><span class="name">Rutênio</span></div>
-    <div class="element metal-transicao" style="grid-column: 9; grid-row: 5;"><span class="num">45</span><span class="sym">Rh</span><span class="name">Ródio</span></div>
-    <div class="element metal-transicao" style="grid-column: 10; grid-row: 5;"><span class="num">46</span><span class="sym">Pd</span><span class="name">Paládio</span></div>
-    <div class="element metal-transicao" style="grid-column: 11; grid-row: 5;"><span class="num">47</span><span class="sym">Ag</span><span class="name">Prata</span></div>
-    <div class="element metal-transicao" style="grid-column: 12; grid-row: 5;"><span class="num">48</span><span class="sym">Cd</span><span class="name">Cádmio</span></div>
-    <div class="element outros-metais" style="grid-column: 13; grid-row: 5;"><span class="num">49</span><span class="sym">In</span><span class="name">Índio</span></div>
-    <div class="element outros-metais" style="grid-column: 14; grid-row: 5;"><span class="num">50</span><span class="sym">Sn</span><span class="name">Estanho</span></div>
-    <div class="element semimetal" style="grid-column: 15; grid-row: 5;"><span class="num">51</span><span class="sym">Sb</span><span class="name">Antimônio</span></div>
-    <div class="element semimetal" style="grid-column: 16; grid-row: 5;"><span class="num">52</span><span class="sym">Te</span><span class="name">Telúrio</span></div>
-    <div class="element halogenio" style="grid-column: 17; grid-row: 5;"><span class="num">53</span><span class="sym">I</span><span class="name">Iodo</span></div>
-    <div class="element gas-nobre" style="grid-column: 18; grid-row: 5;"><span class="num">54</span><span class="sym">Xe</span><span class="name">Xenônio</span></div>
 
-    <div class="element metal-alcalino" style="grid-column: 1; grid-row: 6;"><span class="num">55</span><span class="sym">Cs</span><span class="name">Césio</span></div>
-    <div class="element metal-alcalino-terroso" style="grid-column: 2; grid-row: 6;"><span class="num">56</span><span class="sym">Ba</span><span class="name">Bário</span></div>
-    <div class="element metal-transicao" style="grid-column: 4; grid-row: 6;"><span class="num">72</span><span class="sym">Hf</span><span class="name">Háfnio</span></div>
-    <div class="element metal-transicao" style="grid-column: 5; grid-row: 6;"><span class="num">73</span><span class="sym">Ta</span><span class="name">Tântalo</span></div>
-    <div class="element metal-transicao" style="grid-column: 6; grid-row: 6;"><span class="num">74</span><span class="sym">W</span><span class="name">Tungstênio</span></div>
-    <div class="element metal-transicao" style="grid-column: 7; grid-row: 6;"><span class="num">75</span><span class="sym">Re</span><span class="name">Rênio</span></div>
-    <div class="element metal-transicao" style="grid-column: 8; grid-row: 6;"><span class="num">76</span><span class="sym">Os</span><span class="name">Ósmio</span></div>
-    <div class="element metal-transicao" style="grid-column: 9; grid-row: 6;"><span class="num">77</span><span class="sym">Ir</span><span class="name">Irídio</span></div>
-    <div class="element metal-transicao" style="grid-column: 10; grid-row: 6;"><span class="num">78</span><span class="sym">Pt</span><span class="name">Platina</span></div>
-    <div class="element metal-transicao" style="grid-column: 11; grid-row: 6;"><span class="num">79</span><span class="sym">Au</span><span class="name">Ouro</span></div>
-    <div class="element metal-transicao" style="grid-column: 12; grid-row: 6;"><span class="num">80</span><span class="sym">Hg</span><span class="name">Mercúrio</span></div>
-    <div class="element outros-metais" style="grid-column: 13; grid-row: 6;"><span class="num">81</span><span class="sym">Tl</span><span class="name">Tálio</span></div>
-    <div class="element outros-metais" style="grid-column: 14; grid-row: 6;"><span class="num">82</span><span class="sym">Pb</span><span class="name">Chumbo</span></div>
-    <div class="element outros-metais" style="grid-column: 15; grid-row: 6;"><span class="num">83</span><span class="sym">Bi</span><span class="name">Bismuto</span></div>
-    <div class="element semimetal" style="grid-column: 16; grid-row: 6;"><span class="num">84</span><span class="sym">Po</span><span class="name">Polônio</span></div>
-    <div class="element halogenio" style="grid-column: 17; grid-row: 6;"><span class="num">85</span><span class="sym">At</span><span class="name">Astato</span></div>
-    <div class="element gas-nobre" style="grid-column: 18; grid-row: 6;"><span class="num">86</span><span class="sym">Rn</span><span class="name">Radônio</span></div>
 
-    <div class="element metal-alcalino" style="grid-column: 1; grid-row: 7;"><span class="num">87</span><span class="sym">Fr</span><span class="name">Frâncio</span></div>
-    <div class="element metal-alcalino-terroso" style="grid-column: 2; grid-row: 7;"><span class="num">88</span><span class="sym">Ra</span><span class="name">Rádio</span></div>
-    <div class="element metal-transicao" style="grid-column: 4; grid-row: 7;"><span class="num">104</span><span class="sym">Rf</span><span class="name">Rutherfórdio</span></div>
-    <div class="element metal-transicao" style="grid-column: 5; grid-row: 7;"><span class="num">105</span><span class="sym">Db</span><span class="name">Dúbnio</span></div>
-    <div class="element metal-transicao" style="grid-column: 18; grid-row: 7;"><span class="num">118</span><span class="sym">Og</span><span class="name">Oganessônio</span></div>
-
-    <div class="element lantanideo" style="grid-column: 3; grid-row: 9;"><span class="num">57</span><span class="sym">La</span><span class="name">Lantânio</span></div>
-    <div class="element lantanideo" style="grid-column: 4; grid-row: 9;"><span class="num">58</span><span class="sym">Ce</span><span class="name">Cério</span></div>
-    <div class="element lantanideo" style="grid-column: 5; grid-row: 9;"><span class="num">59</span><span class="sym">Pr</span><span class="name">Praseodímio</span></div>
-    <div class="element lantanideo" style="grid-column: 17; grid-row: 9;"><span class="num">71</span><span class="sym">Lu</span><span class="name">Lutécio</span></div>
-
-    <div class="element actinideo" style="grid-column: 3; grid-row: 10;"><span class="num">89</span><span class="sym">Ac</span><span class="name">Actínio</span></div>
-    <div class="element actinideo" style="grid-column: 4; grid-row: 10;"><span class="num">90</span><span class="sym">Th</span><span class="name">Tório</span></div>
-    <div class="element actinideo" style="grid-column: 17; grid-row: 10;"><span class="num">103</span><span class="sym">Lr</span><span class="name">Laurêncio</span></div>
-    <div class="element metal-transicao" style="grid-column: 6; grid-row: 7;"><span class="num">106</span><span class="sym">Sg</span><span class="name">Seabórgio</span></div>
-    <div class="element metal-transicao" style="grid-column: 7; grid-row: 7;"><span class="num">107</span><span class="sym">Bh</span><span class="name">Bóhrio</span></div>
-    <div class="element metal-transicao" style="grid-column: 8; grid-row: 7;"><span class="num">108</span><span class="sym">Hs</span><span class="name">Hássio</span></div>
-    <div class="element metal-transicao" style="grid-column: 9; grid-row: 7;"><span class="num">109</span><span class="sym">Mt</span><span class="name">Meitnério</span></div>
-    <div class="element metal-transicao" style="grid-column: 10; grid-row: 7;"><span class="num">110</span><span class="sym">Ds</span><span class="name">Darmstádio</span></div>
-    <div class="element metal-transicao" style="grid-column: 11; grid-row: 7;"><span class="num">111</span><span class="sym">Rg</span><span class="name">Roentgênio</span></div>
-    <div class="element metal-transicao" style="grid-column: 12; grid-row: 7;"><span class="num">112</span><span class="sym">Cn</span><span class="name">Copernício</span></div>
-    <div class="element outros-metais" style="grid-column: 13; grid-row: 7;"><span class="num">113</span><span class="sym">Nh</span><span class="name">Nihônio</span></div>
-    <div class="element outros-metais" style="grid-column: 14; grid-row: 7;"><span class="num">114</span><span class="sym">Fl</span><span class="name">Fleróvio</span></div>
-    <div class="element outros-metais" style="grid-column: 15; grid-row: 7;"><span class="num">115</span><span class="sym">Mc</span><span class="name">Moscóvio</span></div>
-    <div class="element outros-metais" style="grid-column: 16; grid-row: 7;"><span class="num">116</span><span class="sym">Lv</span><span class="name">Livermório</span></div>
-    <div class="element halogenio" style="grid-column: 17; grid-row: 7;"><span class="num">117</span><span class="sym">Ts</span><span class="name">Tenessino</span></div>
-
-    <div class="element lantanideo" style="grid-column: 6; grid-row: 9;"><span class="num">60</span><span class="sym">Nd</span><span class="name">Neodímio</span></div>
-    <div class="element lantanideo" style="grid-column: 7; grid-row: 9;"><span class="num">61</span><span class="sym">Pm</span><span class="name">Promécio</span></div>
-    <div class="element lantanideo" style="grid-column: 8; grid-row: 9;"><span class="num">62</span><span class="sym">Sm</span><span class="name">Samário</span></div>
-    <div class="element lantanideo" style="grid-column: 9; grid-row: 9;"><span class="num">63</span><span class="sym">Eu</span><span class="name">Európio</span></div>
-    <div class="element lantanideo" style="grid-column: 10; grid-row: 9;"><span class="num">64</span><span class="sym">Gd</span><span class="name">Gadolínio</span></div>
-    <div class="element lantanideo" style="grid-column: 11; grid-row: 9;"><span class="num">65</span><span class="sym">Tb</span><span class="name">Térbio</span></div>
-    <div class="element lantanideo" style="grid-column: 12; grid-row: 9;"><span class="num">66</span><span class="sym">Dy</span><span class="name">Disprósio</span></div>
-    <div class="element lantanideo" style="grid-column: 13; grid-row: 9;"><span class="num">67</span><span class="sym">Ho</span><span class="name">Hólmio</span></div>
-    <div class="element lantanideo" style="grid-column: 14; grid-row: 9;"><span class="num">68</span><span class="sym">Er</span><span class="name">Érbio</span></div>
-    <div class="element lantanideo" style="grid-column: 15; grid-row: 9;"><span class="num">69</span><span class="sym">Tm</span><span class="name">Túlio</span></div>
-    <div class="element lantanideo" style="grid-column: 16; grid-row: 9;"><span class="num">70</span><span class="sym">Yb</span><span class="name">Itérbio</span></div>
-
-    <div class="element actinideo" style="grid-column: 5; grid-row: 10;"><span class="num">91</span><span class="sym">Pa</span><span class="name">Protactínio</span></div>
-    <div class="element actinideo" style="grid-column: 6; grid-row: 10;"><span class="num">92</span><span class="sym">U</span><span class="name">Urânio</span></div>
-    <div class="element actinideo" style="grid-column: 7; grid-row: 10;"><span class="num">93</span><span class="sym">Np</span><span class="name">Netúnio</span></div>
-    <div class="element actinideo" style="grid-column: 8; grid-row: 10;"><span class="num">94</span><span class="sym">Pu</span><span class="name">Plutônio</span></div>
-    <div class="element actinideo" style="grid-column: 9; grid-row: 10;"><span class="num">95</span><span class="sym">Am</span><span class="name">Amerício</span></div>
-    <div class="element actinideo" style="grid-column: 10; grid-row: 10;"><span class="num">96</span><span class="sym">Cm</span><span class="name">Cúrio</span></div>
-    <div class="element actinideo" style="grid-column: 11; grid-row: 10;"><span class="num">97</span><span class="sym">Bk</span><span class="name">Berquélio</span></div>
-    <div class="element actinideo" style="grid-column: 12; grid-row: 10;"><span class="num">98</span><span class="sym">Cf</span><span class="name">Califórnio</span></div>
-    <div class="element actinideo" style="grid-column: 13; grid-row: 10;"><span class="num">99</span><span class="sym">Es</span><span class="name">Einstênio</span></div>
-    <div class="element actinideo" style="grid-column: 14; grid-row: 10;"><span class="num">100</span><span class="sym">Fm</span><span class="name">Férmio</span></div>
-    <div class="element actinideo" style="grid-column: 15; grid-row: 10;"><span class="num">101</span><span class="sym">Md</span><span class="name">Mendelévio</span></div>
-    <div class="element actinideo" style="grid-column: 16; grid-row: 10;"><span class="num">102</span><span class="sym">No</span><span class="name">Nobélio</span></div>
 </div>
+
+<div class="texto2">
+
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit, <br>
+     sed do eiusmod tempor incididunt ut labore et dolore <br>
+      magna aliqua. Ut enim ad minim veniam, quis nostrud <br> exercitation ullamco laboris nisi ut aliquip ex ea commodo <br> consequat.
+
+
+</div>
+<div class="texto3">
+
+    <div class="Appetizer"> Appetizer </div>
+    <div>
+    Ham & Potato Sandwiches ........... $25.00  <br>
+
+
+(French bread baguette, cooked ham, potato salad) <br>  
+
+Ham & Potato Sandwiches ........... $25.00 <br> 
+
+(French bread baguette, cooked ham, potato salad) <br> <br> 
+
+ <div class="maincourse"> Main Course </div>
+  Ham & Potato Sandwiches ........... $25.00 <br>
+
+(French bread baguette, cooked ham, potato salad) <br>
+
+Ham & Potato Sandwiches ........... $25.00 <br> 
+
+(French bread baguette, cooked ham, potato salad) <br>
+
+   <div class="drinks"> Drinks & Juices </div>
+Ham & Potato Sandwiches ........... $25.00 <br>
+
+(French bread baguette, cooked ham, potato salad) <br>
+
+Ham & Potato Sandwiches ........... $25.00 <br>
+
+(French bread baguette, cooked ham, potato salad) <br> 
+
+    </div>
+</div>
+
+
+
+
 
 </body>
 </html>
